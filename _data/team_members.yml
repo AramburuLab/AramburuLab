@@ -1,26 +1,109 @@
-- name: Iker Valle Aramburu
-  photo: Iker.jpg
-  info: MIMS Group Leader, since September 2024
-  email: iker.aramburu@umu.se
-  number_educ: 4
-  education1: EMBO and Wellcome Postdoctoral Fellow at The Francis Crick Institute with <a href="https://www.crick.ac.uk/research/labs/venizelos-papayannopoulos">Venizelos Papayannopoulos</a> 
-  education2: PhD at EMBL Heidelberg with <a href="https://www.imb.de/students-postdocs/international-phd-programme/ipp-groups/edward-lemke">Edward A. Lemke</a> 
-  education3: MSc Molecular Biosciences at Heidelberg University
-  education4: Degree of Biochemistry at the University of the Basque Country
+members:
+  - IkerValleAramburu
+  - AnupRam
+  - MireiaMallorquíMerino
+  - RytisStakaitis
+  - JoseAntonioFloresGonzalez
+  - DivyanshuAwasthi
+  - JaredMorgan
+  - LucíaBlázquezPérez
 
-- name: Patricia Gimeno
-  photo: Patricia.png
-  info: Research Assistant, since October 2024
-  email: patricia.gimeno@umu.se
-  number_educ: 1
-  education1: MSci Biological Sciences, UCL
-
-- name: Anup Ram
-  photo: Anup.jpg
-  info: Postdoctoral Scholar, since February 2025
-  email: anup.ram@umu.se
-  number_educ: 2
-  education1: PhD at National Institute of Science Education and Research (India)
-  education2: Bio = My name is Anup Kumar Ram and I am a postdoctoral researcher in the Aramburu lab. I completed my PhD from National Institute of Science Education and Research (India), where I studied how compromised protein translation initiation fidelity affects cellular physiology using proteomics, riboseq, genetics, biochemistry and imaging. Since I joined the Aramburu lab in February 2025, I have been working on identifying sORF encoded microproteins during infection and exploring their molecular function. Being a researcher, what excites me the most is to know the unkown. Outside lab, I love music, poetry, cricket, cooking and going to mountains.
+alumni:
+  - PatriciaGimeno
+  - Ruth-FeliciaAndersson
 
 
+IkerValleAramburu:
+  name: Iker Valle Aramburu
+  photo: Iker Valle Aramburu.jpg
+  info: Research Fellow
+  institution: Umeå University
+  url: https://www.umu.se/en/staff/iker-aramburu/
+  links:
+    - name: Email
+      url: iker.aramburu@umu.se
+    - name: Bluesky
+      url: https://bsky.app/profile/ivaramburu.bsky.social
+
+AnupRam:
+  name: Anup Ram
+  photo: Anup Ram.webp
+  info: Postdoctoral Fellow
+  institution: Umeå University
+  url: https://www.umu.se/en/staff/anup-ram/
+  links:
+    - name: Email
+      url: anup.ram@umu.se
+
+RytisStakaitis:
+  name: Rytis Stakaitis
+  photo: Rytis Stakaitis.webp
+  info: Postdoctoral Fellow
+  institution: Umeå University
+  url: https://www.umu.se/en/staff/rytis-stakaitis/
+  links:
+    - name: Email
+      url: rytis.stakaitis@umu.se
+ 
+MireiaMallorquíMerino:
+  name: Mireia Mallorquí Merino
+  photo: Mireia Mallorquí Merino.webp
+  info: Doctoral Student
+  institution: Umeå University
+  url: https://www.umu.se/en/staff/mireia-mallorqui
+  links:
+    - name: Email
+      url: mireia.mallorqui@umu.se
+  
+JoseAntonioFloresGonzalez:
+  name: Jose Antonio Flores Gonzalez
+  photo: Jose Antonio Flores Gonzalez.webp
+  info: Doctoral Student
+  institution: Umeå University
+  url: https://www.umu.se/en/staff/jose-flores/
+  links:
+    - name: Email
+      url: jose.flores@umu.se
+
+DivyanshuAwasthi:
+  name: Divyanshu Awasthi
+  photo: empty.jpg
+  info: Project Assistant
+  institution: Umeå University
+  url: https://www.umu.se/en/staff/divyanshu-awasthi/
+  links:
+    - name: Email
+      url: divyanshu.awasthi@umu.se
+
+JaredMorgan:
+  name: Jared Morgan
+  photo: Jared Morgan.jpg
+  info: Project Assistant
+  institution: Umeå University
+  url: https://www.umu.se/en/staff/jared-morgan/
+  links:
+    - name: Email
+      url: jared.morgan@umu.se
+
+PatriciaGimeno:
+  name: Patricia Gimeno
+  photo: Patricia Gimeno.png
+  info: Project Assistant, 2024-2025
+  institution: Umeå University
+
+Ruth-FeliciaAndersson:
+  name: Ruth-Felicia Andersson
+  photo: empty.jpg
+  info: Masters Student 2025
+  institution: Umeå University
+  url: https://www.umu.se/en/staff/ruth-felicia-andersson/
+
+LucíaBlázquezPérez:
+  name: Lucía Blázquez Pérez
+  photo: empty.jpg
+  info: Erasmus Student
+  institution: 
+  url: 
+  links:
+    - name: Email
+      url: lubl0014@student.umu.se
